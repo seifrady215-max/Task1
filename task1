@@ -1,1 +1,19 @@
+---Q1--
+START
+INPUT student grade
+IF student grade >=50
+PRINT "successful"
+ELSE 
+PRINT "fail"
+END IF
+END
 
+---Q2--
+START 
+INPUT seat student 
+IF seat student is found in list 
+PRINT " accept "
+ELSE 
+PRINT " reject "
+END IF
+END
