@@ -1,1 +1,97 @@
+Q 1
+~~~~~~~~
+#include<iostream>
+using namespace std;
 
+int main() {
+    cout << "enter sides" << endl;
+     float a,b,c ;
+     cin >> a>>b>>c;
+     float sum1=a+b;
+     float sum2=a+c;
+     float sum3=c+b;
+
+    if(a>0&& b>0&& c>0&&sum1>c&&sum2>b&&sum3>a) {
+    cout << "valid triangl" << endl;
+    }else{
+        cout<<"Invalid triangl"<<endl;
+        return 0;
+    }
+
+    if(a==b&&b==c) {
+    cout << "equilateral triangle" << endl;
+    }
+    else if (a==b||b==c||a==c) {
+    cout << "isosceles triangle" << endl;
+    }
+    else  {
+    cout << "scalene" << endl;
+    }
+
+
+}
+
+
+Q 2
+~~~~~~~~~
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num1,num2;
+    int choice;
+    char again;
+
+    do{
+        cout<<"============Calculator============"<<endl;
+        cout<<"1. add (+)"<<endl;
+        cout<<"2. sub (-)"<<endl;
+        cout<<"3. mul (*)"<<endl;
+        cout<<"4. div (/)"<<endl;
+        cout<<"5. mod (%)"<<endl;
+
+        cout<<"Enter your operator: ";
+        cin>>choice;
+
+        cout<<"Enter first number: ";
+        cin>>num1;
+
+        cout<<"Enter second number: ";
+        cin>>num2;
+
+        if(choice==1){
+            cout<<"your result = "<<num1+num2<<endl;
+        }else if(choice==2){
+            cout<<"your result = "<<num1-num2<<endl;
+        }
+        else if(choice==3){
+            cout<<"your result = "<<num1*num2<<endl;
+        }
+        else if(choice==4){
+            if(num2!=0){
+                cout<<"your result = "<<(double)num1/num2 <<endl;
+            }else{
+                cout<<"eeeeeeeeeeeeeeeeeeerrorrrrrrrrr"<<endl;
+            }
+        }else if(choice==5){
+            if(num2!=0){
+                cout<<"your result = "<<num1%num2<<endl;
+            }else{
+                cout<<"eeeeeeeeeeeeeeeeeeeerrorrrrrrrrrr"<<endl;
+            }
+        }else{
+            cout<<"invalid choice!!!!"<<endl<<endl;
+        }
+
+        cout<<"Do you want to calculate again(y/n)>";
+        cin>>again;
+
+    }while(again=='y'||again=='Y');
+
+    cout<<"End"<<endl;
+
+    return 0;
+}
+
+
+Thanks to the greatest engineer I've ever seen 
