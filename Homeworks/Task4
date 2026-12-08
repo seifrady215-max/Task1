@@ -1,1 +1,69 @@
+Q1 
+~~~~~
 
+#include <iostream> 
+using namespace std;
+
+int main() {
+
+int number ;
+int evenresults =0 ;
+char choice ;
+cout << "enter number" << endl;
+cin >> number;
+
+for ( int i=1; i<=12 ; i++) {
+            cout << number << " x " << i << " = " << (number * i) << endl;
+        }
+        cout << "\nEven Results:" << endl;
+        for (int i = 1; i <= 12; i++) {
+            int result = number * i;
+            if (result % 2 == 0) {
+                cout << result << " ";
+                evenresults += result;
+            }
+        }
+
+        cout << "\n\nresults of Even Results: " << evenresults<< endl;
+
+        // 5. Ask the user if they want to repeat
+        cout << "\nDo you want another table? (y/n): ";
+        cin >> choice;
+        cout << endl;
+  do { int evenresults = 0 ;
+   }  while (choice == 'y' || choice == 'Y');
+    
+    return 0;
+}
+
+Q2
+~~~~~
+#include<iostream>
+using namespace std;
+
+int main() {
+int x ;
+cout << "enter x" << endl;
+cin >> x;
+int evencount =0 ;
+int oddcount =0 ;
+for(int i =1; i<=x;i++){
+if(i%2==0){
+cout << "even" << endl;
+
+evencount ++ ;
+}
+else {
+cout << "odd" << endl;
+
+oddcount ++ ;
+}
+
+
+}
+cout << "evencount" << evencount << endl;
+cout << "oddcount" << oddcount <<endl;
+return 0 ;
+}
+
+thanks 💖❤️q
